@@ -1,0 +1,7 @@
+POST http://localhost:8080/user
+Content-Type: application/json
+
+{
+  "id": 1,
+  "username": "wxL"
+}
