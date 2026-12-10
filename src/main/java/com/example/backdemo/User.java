@@ -1,9 +1,13 @@
 package com.example.backdemo;
 
 
+import javax.validation.constraints.NotBlank;
+
 public class User {
     private Long id;
+    @NotBlank(message = "用户名必须")
     private  String username;
+    @NotBlank(message = "密码必须")
     private  String password;
     public User() {
     }
