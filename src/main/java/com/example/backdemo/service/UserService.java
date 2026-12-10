@@ -1,6 +1,10 @@
 package com.example.backdemo.service;
 import com.example.backdemo.User;
 
+import java.util.List;
+
 public interface UserService {
-    String registerUser(User user);
+    boolean registerUser(User user);
+
+    List<User> listUsers();
 }
